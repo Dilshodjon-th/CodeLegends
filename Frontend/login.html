@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirish | CodeLegends</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <div class="auth-card">
+        <a class="logo" href="index.html">Code<span>Legends</span></a>
+
+        <div class="tabs">
+            <button id="tabLogin" class="tab active" onclick="showTab('login')">Kirish</button>
+            <button id="tabRegister" class="tab" onclick="showTab('register')">Ro'yxatdan o'tish</button>
+        </div>
+
+        <p id="authMessage" class="auth-message"></p>
+
+        <div id="loginForm">
+            <input id="loginEmail" type="email" placeholder="Email">
+            <input id="loginPassword" type="password" placeholder="Parol">
+            <button class="add-btn" onclick="login()">Kirish</button>
+        </div>
+
+        <div id="registerForm" hidden>
+            <input id="regName" type="text" placeholder="Ismingiz">
+            <input id="regEmail" type="email" placeholder="Email">
+            <input id="regPassword" type="password" placeholder="Parol (kamida 6 belgi)">
+            <select id="regRole">
+                <option value="tenant">Men ijarachiman</option>
+                <option value="landlord">Men uy egasiman</option>
+            </select>
+            <button class="add-btn" onclick="register()">Ro'yxatdan o'tish</button>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
